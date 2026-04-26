@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #0d1117;
+        color: #ffffff;
+        font-family: 'Segoe UI', Roboto, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    .xatspace-container {
+        width: 100%;
+        max-width: 850px;
+        background: rgba(22, 27, 34, 0.8);
+        border: 2px solid #00d4ff;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 0 30px rgba(0, 212, 255, 0.15);
+        text-align: center;
+        cursor: crosshair;
+    }
+
+    .header h1 {
+        font-size: 5.5rem;
+        margin: 0;
+        text-transform: uppercase;
+        color: #fff;
+        font-weight: 900;
+        letter-spacing: 4px;
+        text-shadow: 0 0 10px rgba(0, 212, 255, 0.8), 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(0, 212, 255, 0.3);
+        animation: neonPulse 2s infinite ease-in-out;
+    }
+
+    @keyframes neonPulse {
+        0%, 100% {
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.8), 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(0, 212, 255, 0.3);
+        }
+        50% {
+            text-shadow: 0 0 15px rgba(0, 212, 255, 1), 0 0 30px rgba(0, 212, 255, 0.8), 0 0 60px rgba(0, 212, 255, 0.6), 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    .status-info {
+        color: #00d4ff;
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    .dropdown-details {
+        background: rgba(30, 35, 45, 0.6);
+        border-radius: 15px;
+        border: 1px solid rgba(0, 212, 255, 0.3);
+        overflow: hidden;
+        transition: 0.3s;
+    }
+
+    .dropdown-summary {
+        padding: 20px;
+        font-size: 1.8rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #f0f6fc;
+        cursor: pointer;
+        list-style: none;
+        outline: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        transition: 0.3s;
+    }
+
+    .dropdown-summary:hover {
+        background: rgba(0, 212, 255, 0.1);
+        color: #00d4ff;
+    }
+
+    .dropdown-summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .dropdown-summary::after {
+        content: '▼';
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+
+    details[open] .dropdown-summary::after {
+        transform: rotate(180deg);
+        color: #00d4ff;
+    }
+
+    .game-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 20px 30px 30px 30px;
+        border-top: 1px solid rgba(0, 212, 255, 0.1);
+    }
+
+    .game-item {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #c9d1d9;
+        text-transform: uppercase;
+        transition: 0.3s;
+        padding: 5px;
+    }
+
+    .game-item:hover {
+        color: #00d4ff;
+        transform: scale(1.05);
+    }
+
+    .footer-text {
+        margin-top: 40px;
+        font-size: 0.7rem;
+        color: #8b949e;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+</style>
+</head>
+<body>
+
+<div class="xatspace-container">
+    <div class="header">
+        <h1>SHELBY</h1>
+        <div class="status-info">
+            Nivel de Gamer: 2026
+        </div>
+    </div>
+
+    <details class="dropdown-details">
+        <summary class="dropdown-summary">Videojuegos Favoritos</summary>
+        <div class="game-grid">
+            <div class="game-item">Halo</div>
+            <div class="game-item">Gears of War</div>
+            <div class="game-item">Forza Motorsport</div>
+            <div class="game-item">Forza Horizon</div>
+            <div class="game-item">Battlefield</div>
+            <div class="game-item">Call Of Duty</div>
+            <div class="game-item">Age of Empires</div>
+            <div class="game-item">NFS: Underground 2</div>
+            <div class="game-item">Ride</div>
+            <div class="game-item">Battlefront 2</div>
+        </div>
+    </details>
+
+    <div class="footer-text">
+        CONEXIÓN DESDE ARGENTINA // SISTEMA OPERATIVO GAMER V1.0
+    </div>
+</div>
+
+</body>
+</html>
